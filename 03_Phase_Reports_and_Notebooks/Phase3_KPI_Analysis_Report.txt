@@ -1,0 +1,94 @@
+
+INDIAKART E-COMMERCE ANALYTICS
+PHASE 3: KPI ANALYSIS REPORT
+
+1. Total Revenue
+   Result: Rs. 3,147,385,544.58 (Rs. 314.74 crore)
+   Observation: IndiaKart generated total revenue of approximately Rs. 314.74 crore.
+
+2. Total Orders
+   Result: 50,000
+   Observation: The dataset contains 50,000 unique orders.
+
+3. Average Order Value
+   Result: Rs. 62,947.71
+   Observation: The average order value is approximately Rs. 62,948.
+
+4. Order Delivery Rate
+   Result: 32,499 delivered orders (65.00%)
+   Observation: 65% of orders were successfully delivered.
+
+5. Order Cancellation Rate
+   Result: 5,996 cancelled orders (11.99%)
+   Observation: Around 12% of orders were cancelled. The reasons for cancellations can be investigated.
+
+6. Order Return Rate
+   Result: 3,933 returned orders (7.87%)
+   Observation: Around 7.87% of orders were returned. Improving product quality and customer satisfaction may help reduce returns.
+
+7. Payment Success Rate
+   Result: 48,252 successful payments (96.50%)
+   Observation: Most payments were successful. The remaining failed payments can be investigated.
+
+8. Total Customers
+   Result: 10,000 unique customers
+   Observation: The dataset contains 10,000 unique customers.
+
+9. Total Products
+   Result: 1,000 unique products
+   Observation: IndiaKart offers 1,000 unique products.
+
+10. Total Returns
+    Result: 10,000 return records
+    Observation: The returns dataset contains 10,000 records for further return analysis.
+
+11. Average Customer Age
+    Result: 41.68 years
+    Observation: The average customer age is approximately 42 years.
+
+12. Total Suppliers
+    Result: 200 unique suppliers
+    Observation: IndiaKart works with 200 unique suppliers.
+
+13. Sales by Payment Method
+    UPI: Rs. 108.50 crore
+    Credit Card: Rs. 64.71 crore
+    Debit Card: Rs. 47.90 crore
+    Cash on Delivery: Rs. 36.90 crore
+    Net Banking: Rs. 25.47 crore
+    EMI: Rs. 18.92 crore
+    Wallet: Rs. 12.35 crore
+    Observation: UPI generated the highest payment value, while Wallet generated the lowest.
+
+14. Top 5 Product Categories by Revenue
+    Electronics: Rs. 152.03 crore
+    Sports & Fitness: Rs. 48.80 crore
+    Home & Kitchen: Rs. 23.95 crore
+    Fashion: Rs. 15.59 crore
+    Automotive: Rs. 10.46 crore
+    Observation: Electronics generated the highest revenue among the five categories.
+
+15. Average Payment Amount
+    Result: Rs. 62,947.71
+    Observation: The average payment amount was approximately Rs. 62,948.
+
+KEY FINDINGS
+
+- IndiaKart generated approximately Rs. 314.74 crore in revenue.
+- The order delivery rate was 65%.
+- UPI was the most commonly used payment method by total payment value.
+- Electronics was the highest revenue-generating product category among the top five.
+- The payment success rate was 96.50%.
+- Order cancellations and returns can be studied further to identify areas for improvement.
+
+CONCLUSION
+
+The KPI analysis helped understand IndiaKart's overall business performance,
+including revenue, orders, customers, payments, deliveries, returns and
+product categories.
+
+The results show strong payment performance and good revenue contribution
+from Electronics. The business can focus on reducing cancellations and
+returns and improving the order delivery rate to improve overall performance.
+
+END OF REPORT

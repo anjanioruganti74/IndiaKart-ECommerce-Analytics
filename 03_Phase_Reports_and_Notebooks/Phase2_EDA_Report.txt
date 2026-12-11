@@ -1,0 +1,54 @@
+IndiaKart E-Commerce Analytics
+
+Phase 2: Exploratory Data Analysis (EDA)
+
+1. Introduction
+
+In this phase, I performed Exploratory Data Analysis (EDA) on the cleaned IndiaKart datasets using Python in Google Colab. The main goal was to understand sales trends, customer behaviour, product performance, payment methods, returns, and inventory details.
+
+2. Dataset Overview
+
+The project contains 8 datasets:
+
+- Customers
+- Orders
+- Order Items
+- Products
+- Payments
+- Returns
+- Inventory
+- Suppliers
+
+3. EDA Analysis and Visualizations
+
+1. Monthly Sales Trend: Analysed monthly sales and order patterns to identify changes in sales over time.
+
+2. Order Status Distribution: Compared delivered, cancelled, shipped, returned, and processing orders. Delivered orders were the highest.
+
+3. Payment Method Distribution: Compared different payment methods. UPI was the most commonly used method, while Wallet was the least used.
+
+4. Top 10 Best-Selling Products: Identified the ten products with the highest total quantities sold.
+
+5. Sales by Product Category: Compared sales across different product categories.
+
+6. Top 10 Customers by Purchase Amount: Identified customers with the highest total purchase amounts.
+
+7. Returns by Product Category: Analysed returned items across different product categories.
+
+8. Inventory Stock Analysis: Compared available inventory stock across warehouse locations.
+
+9. Payment Status Analysis: Compared successful and failed payments. Most payments were successful.
+
+10. Customer Age Distribution: Analysed the age distribution of customers using a histogram.
+
+4. Key Findings
+
+- Delivered orders account for the largest order-status group.
+- UPI is the most popular payment method.
+- January 2025 recorded the highest monthly sales in the analysed data.
+- Most payments were successful.
+- Product sales, customer purchases, returns, and inventory levels vary across categories and locations.
+
+5. Conclusion
+
+Through this EDA phase, I explored the IndiaKart datasets and created 10 visualizations to understand important business patterns. These findings will help in the next phase of KPI analysis and dashboard development.

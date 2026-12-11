@@ -1,0 +1,36 @@
+Phase 5 – Power BI Dashboard Report
+
+Project: IndiaKart E-Commerce Analytics
+
+Tool Used: Microsoft Power BI Desktop
+
+Work Completed
+
+- Imported all 8 cleaned datasets into Power BI.
+- Created relationships between the datasets.
+- Developed 6 KPI cards:
+  - Total Revenue
+  - Total Orders
+  - Average Order Value
+  - Delivery Rate
+  - Cancellation Rate
+  - Payment Success Rate
+- Created 5 charts:
+  - Monthly Sales Trend
+  - Order Status Distribution
+  - Sales by Payment Method
+  - Revenue by Product Category
+  - Inventory Stock by Warehouse
+
+Key Findings
+
+- Total Revenue: ₹314.74 crore
+- Total Orders: 50,000
+- Average Order Value: ₹62,947.71
+- Delivery Rate: 65%
+- Cancellation Rate: 11.99%
+- Payment Success Rate: 96.50%
+
+Conclusion
+
+The Power BI dashboard presents important business information in a simple visual format. It helps understand sales performance, customer orders, payment methods, product categories, and inventory levels.

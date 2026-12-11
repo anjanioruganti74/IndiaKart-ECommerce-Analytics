@@ -1,0 +1,53 @@
+IndiaKart E-Commerce Analytics – Phase 4 SQL Analysis Report
+
+Tools Used
+
+- Python
+- SQLite
+- Google Colab
+- Pandas
+
+Work Completed
+
+I used SQLite to analyse the eight cleaned IndiaKart datasets. I created database tables and performed SQL queries to understand business performance.
+
+SQL Analysis Performed
+
+1. Total revenue analysis
+2. Total orders analysis
+3. Order status analysis
+4. Payment method analysis
+5. Top 10 best-selling products
+6. Revenue by product category
+7. Top 10 customers by revenue
+8. Monthly sales analysis
+9. Order delivery performance
+10. Payment status analysis
+11. Inventory stock by warehouse
+12. Return reason analysis
+13. Refund status investigation
+14. Database table record verification
+
+Key Findings
+
+- Total revenue: ₹314.74 crore
+- Total orders: 50,000
+- Average order value: ₹62,947.71
+- Delivery rate: 65%
+- Cancellation rate: 11.99%
+- Payment success rate: 96.50%
+- Electronics generated the highest category revenue.
+- UPI was the most-used payment method.
+- Chennai warehouse had the highest available stock.
+
+Database Verification
+
+All eight tables were successfully loaded into SQLite with 222,200 records in total.
+
+Challenges
+
+I initially faced some issues with SQL column names and refund status values. I checked the table structures and corrected the queries. I used SQLite in Google Colab instead of MySQL Workbench.
+
+Conclusion
+
+This phase helped me understand sales, orders, payments, customers, returns and inventory using SQL. The analysis provided useful insights into IndiaKart's business performance.

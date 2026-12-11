@@ -1,0 +1,41 @@
+INDIAKART E-COMMERCE ANALYTICS
+
+PHASE 1: DATA QUALITY REPORT
+
+1. DATA OVERVIEW
+
+Total datasets: 8
+
+- Customers: 10,000 rows
+- Orders: 50,000 rows
+- Order Items: 100,000 rows
+- Products: 1,000 rows
+- Payments: 50,000 rows
+- Returns: 10,000 rows
+- Inventory: 1,000 rows
+- Suppliers: 200 rows
+
+2. DATA QUALITY FINDINGS
+
+- No duplicate rows were found in the datasets.
+- No negative numerical values were found.
+- Date columns were converted into datetime format.
+- Orders had 17,501 missing delivery dates.
+- Customers had 6,068 missing last login dates.
+- Inventory had 613 missing restock dates.
+- Payments had missing refund dates in all 50,000 records, and refund amounts were zero.
+- Customer ages were between 18 and 65 years.
+- Discount values were checked, and no invalid discounts were found.
+
+3. DATA CLEANING WORK COMPLETED
+
+- Loaded all 8 datasets using Python and Pandas.
+- Checked missing values and duplicate records.
+- Checked numerical values and data consistency.
+- Converted date columns into datetime format.
+- Preserved valid missing values instead of filling them with incorrect information.
+- Saved all 8 cleaned datasets as CSV files.
+
+4. CONCLUSION
+
+The data cleaning process helped improve the quality and consistency of the IndiaKart datasets. The cleaned datasets were prepared for further Exploratory Data Analysis (EDA), KPI Analysis and business insights.
